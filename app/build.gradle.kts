@@ -47,6 +47,14 @@ kotlin {
     }
 }
 
+androidComponents {
+    onVariants { variant ->
+        variant.outputs.forEach { output ->
+            output.outputFileName.set("v2rayNG-convert.apk")
+        }
+    }
+}
+
 dependencies {
     compileOnly(libs.libxposed.api)
     testImplementation("junit:junit:4.13.2")
