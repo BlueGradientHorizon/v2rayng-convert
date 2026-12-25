@@ -23,6 +23,7 @@ The idea comes from [2dust/v2rayNG#6684](https://github.com/2dust/v2rayNG/issues
 - Outbound tags are appended to profile names as `Profile name [tag]`; if a tag is missing, `Profile name [#N]` is used.
 - Service outbounds such as `freedom`, `blackhole`, `dns`, `loopback`, `direct` and `block` are skipped.
 - Original custom profiles are left untouched.
+- Supports LSPosed hot reload: module updates can replace hooks in a running v2rayNG process without restarting it.
 - All UI strings are localized for the languages supported by v2rayNG.
 
 ### Supported outbound protocols

@@ -92,6 +92,8 @@ internal object TargetBridge {
         return classCache.getOrPut(name) { Class.forName(name, false, loader) }
     }
 
+    fun currentClassLoader(): ClassLoader? = targetClassLoader
+
     private fun method(className: String, name: String, vararg parameterTypes: Class<*>): Method {
         val key = className + "#" + name + parameterTypes.joinToString(",") { it.name }
         return methodCache.getOrPut(key) {
