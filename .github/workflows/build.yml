@@ -84,7 +84,7 @@ jobs:
             java -jar "$npatch_jar" --embed "$module_apk" --output out "$input"
             patched=$(find out -maxdepth 1 -type f -name "v2rayNG_${V2RAYNG_TAG}_${variant}-*-npatched.apk" -print -quit)
             test -n "$patched"
-            mv "$patched" "out/v2rayNG_${V2RAYNG_TAG}_${variant}-npatched.apk"
+            mv "$patched" "out/v2rayNG_${V2RAYNG_TAG}_${variant}-npatch.apk"
           done
 
       - name: Upload patched arm64 APK
