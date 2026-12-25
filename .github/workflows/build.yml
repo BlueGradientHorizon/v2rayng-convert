@@ -6,6 +6,11 @@ on:
 permissions:
   contents: read
 
+env:
+  V2RAYNG_TAG: "2.4.9"
+  NPATCH_TAG: "v1.1.0"
+  NPATCH_JAR_NAME: "jar-v1.1.0-857-release.jar"
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -36,6 +41,65 @@ jobs:
       - name: Upload APK
         uses: actions/upload-artifact@v7
         with:
-          path: app/build/outputs/apk/debug/app-debug.apk
+          name: v2rayNG-convert
+          path: app/build/outputs/apk/debug/v2rayNG-convert.apk
+          archive: false
+          if-no-files-found: error
+
+  npatch:
+    needs: build
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download module APK
+        uses: actions/download-artifact@v7
+        with:
+          name: v2rayNG-convert
+          path: module
+
+      - name: Set up Java
+        uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: '25'
+
+      - name: Download original APKs and NPatch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p originals npatch out
+          gh release download "$V2RAYNG_TAG" -R 2dust/v2rayNG \
+            -p "v2rayNG_${V2RAYNG_TAG}_arm64-v8a.apk" \
+            -p "v2rayNG_${V2RAYNG_TAG}_universal.apk" \
+            -D originals --clobber
+          gh release download "$NPATCH_TAG" -R 7723mod/NPatch \
+            -p "$NPATCH_JAR_NAME" -D npatch --clobber
+
+      - name: Patch v2rayNG APKs
+        run: |
+          set -euo pipefail
+          module_apk="module/v2rayNG-convert.apk"
+          npatch_jar="npatch/${NPATCH_JAR_NAME}"
+          for variant in arm64-v8a universal; do
+            input="originals/v2rayNG_${V2RAYNG_TAG}_${variant}.apk"
+            java -jar "$npatch_jar" --embed "$module_apk" --output out "$input"
+            patched=$(find out -maxdepth 1 -type f -name "v2rayNG_${V2RAYNG_TAG}_${variant}-*-npatched.apk" -print -quit)
+            test -n "$patched"
+            mv "$patched" "out/v2rayNG_${V2RAYNG_TAG}_${variant}-npatched.apk"
+          done
+
+      - name: Upload patched arm64 APK
+        uses: actions/upload-artifact@v7
+        with:
+          name: v2rayNG-${{ env.V2RAYNG_TAG }}-arm64-v8a-npatch
+          path: out/v2rayNG_${{ env.V2RAYNG_TAG }}_arm64-v8a-npatch.apk
+          archive: false
+          if-no-files-found: error
+
+      - name: Upload patched universal APK
+        uses: actions/upload-artifact@v7
+        with:
+          name: v2rayNG-${{ env.V2RAYNG_TAG }}-universal-npatch
+          path: out/v2rayNG_${{ env.V2RAYNG_TAG }}_universal-npatch.apk
           archive: false
           if-no-files-found: error

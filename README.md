@@ -64,7 +64,7 @@ Both the standard nested Xray outbound layout (`vnext`, `servers`, `users`, `pee
 
 ## Installation
 
-1. Download or build `app-debug.apk`.
+1. Download or build `v2rayNG-convert.apk`.
 2. Install it on the Android device.
 3. Open LSPosed and enable **v2rayNG Convert**.
 4. Make sure the module scope includes the installed v2rayNG package:
@@ -116,7 +116,7 @@ Build the debug APK:
 The APK is written to:
 
 ```text
-app/build/outputs/apk/debug/app-debug.apk
+app/build/outputs/apk/debug/v2rayNG-convert.apk
 ```
 
 Run unit tests:
