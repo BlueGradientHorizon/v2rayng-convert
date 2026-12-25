@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">v2rayNG Convert</string>
+    <string name="module_description">Converts custom Xray JSON profiles from v2rayNG subscriptions into regular profiles.</string>
+    <string name="menu_convert_xray_profiles">Convert custom Xray profiles</string>
+    <string name="xray_group_name">%1$s (Xray)</string>
+    <string name="xray_group_suffix">\u0020(Xray)</string>
+    <string name="fallback_subscription_name">Subscription</string>
+    <string name="fallback_xray_name">Xray</string>
+    <string name="xray_remarks_with_tag">%1$s [%2$s]</string>
+    <string name="xray_remarks_with_index">%1$s [#%2$d]</string>
+    <string name="toast_select_group_first">Select a subscription group first</string>
+    <string name="toast_subscription_not_found">Selected subscription was not found</string>
+    <string name="toast_select_source_subscription">Select the source subscription, not its (Xray) group</string>
+    <string name="toast_no_custom_profiles">No custom Xray JSON profiles found in the selected subscription</string>
+    <string name="toast_no_profiles_converted_skipped">No profiles converted (%1$d skipped)</string>
+    <string name="toast_no_convertible_outbounds">No convertible Xray outbounds found</string>
+    <string name="toast_conversion_failed">Conversion failed (%1$s)</string>
+    <string name="toast_converted_profiles">Converted %1$d profile(s) into \"%2$s\"</string>
+    <string name="toast_converted_profiles_details">Converted %1$d profile(s) into \"%2$s\" (%3$s)</string>
+    <string name="toast_skipped_count">%1$d skipped</string>
+    <string name="toast_warning_count">%1$d warning(s)</string>
+    <string name="toast_v2rayng_not_ready">v2rayNG is not ready yet</string>
+</resources>

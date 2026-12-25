@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="module_description">يحوّل ملفات تعريف Xray JSON المخصصة من اشتراكات v2rayNG إلى ملفات تعريف عادية.</string>
+    <string name="menu_convert_xray_profiles">تحويل ملفات تعريف Xray المخصصة</string>
+    <string name="xray_group_name">%1$s (Xray)</string>
+    <string name="xray_group_suffix">\u0020(Xray)</string>
+    <string name="fallback_subscription_name">الاشتراك</string>
+    <string name="fallback_xray_name">Xray</string>
+    <string name="xray_remarks_with_tag">%1$s [%2$s]</string>
+    <string name="xray_remarks_with_index">%1$s [#%2$d]</string>
+    <string name="toast_select_group_first">اختر مجموعة اشتراك أولاً</string>
+    <string name="toast_subscription_not_found">لم يتم العثور على الاشتراك المحدد</string>
+    <string name="toast_select_source_subscription">اختر الاشتراك المصدر، وليس مجموعة (Xray) الخاصة به</string>
+    <string name="toast_no_custom_profiles">لم يتم العثور على ملفات تعريف Xray JSON مخصصة في الاشتراك المحدد</string>
+    <string name="toast_no_profiles_converted_skipped">لم يتم تحويل أي ملفات تعريف (تم تخطي %1$d)</string>
+    <string name="toast_no_convertible_outbounds">لم يتم العثور على outbounds Xray قابلة للتحويل</string>
+    <string name="toast_conversion_failed">فشل التحويل (%1$s)</string>
+    <string name="toast_converted_profiles">تم تحويل %1$d ملف تعريف إلى \"%2$s\"</string>
+    <string name="toast_converted_profiles_details">تم تحويل %1$d ملف تعريف إلى \"%2$s\" (%3$s)</string>
+    <string name="toast_skipped_count">تم تخطي %1$d</string>
+    <string name="toast_warning_count">تحذيرات: %1$d</string>
+    <string name="toast_v2rayng_not_ready">v2rayNG غير جاهز بعد</string>
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="module_description">د v2rayNG ګډونونو څخه دودیز Xray JSON پروفایلونه عادي پروفایلونو ته بدلوي.</string>
+    <string name="menu_convert_xray_profiles">دودیز Xray پروفایلونه بدل کړئ</string>
+    <string name="xray_group_name">%1$s (Xray)</string>
+    <string name="xray_group_suffix">\u0020(Xray)</string>
+    <string name="fallback_subscription_name">ګډون</string>
+    <string name="fallback_xray_name">Xray</string>
+    <string name="xray_remarks_with_tag">%1$s [%2$s]</string>
+    <string name="xray_remarks_with_index">%1$s [#%2$d]</string>
+    <string name="toast_select_group_first">لومړی د ګډون یوه ډله وټاکئ</string>
+    <string name="toast_subscription_not_found">ټاکلی ګډون ونه موندل شو</string>
+    <string name="toast_select_source_subscription">اصلي ګډون وټاکئ، نه د هغه (Xray) ډله</string>
+    <string name="toast_no_custom_profiles">په ټاکلي ګډون کې دودیز Xray JSON پروفایلونه ونه موندل شول</string>
+    <string name="toast_no_profiles_converted_skipped">هیڅ پروفایل بدل نه شو (%1$d پرېښودل شو)</string>
+    <string name="toast_no_convertible_outbounds">د بدلون وړ Xray outbound ونه موندل شو</string>
+    <string name="toast_conversion_failed">بدلون ناکام شو (%1$s)</string>
+    <string name="toast_converted_profiles">%1$d پروفایلونه \"%2$s\" ته بدل شول</string>
+    <string name="toast_converted_profiles_details">%1$d پروفایلونه \"%2$s\" ته بدل شول (%3$s)</string>
+    <string name="toast_skipped_count">%1$d پرېښودل شو</string>
+    <string name="toast_warning_count">%1$d خبرداری</string>
+    <string name="toast_v2rayng_not_ready">v2rayNG لا چمتو نه دی</string>
+</resources>

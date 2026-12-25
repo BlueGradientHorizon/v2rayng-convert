@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="module_description">v2rayNG abunəliklərindəki xüsusi Xray JSON profillərini adi profillərə çevirir.</string>
+    <string name="menu_convert_xray_profiles">Xüsusi Xray profillərini çevir</string>
+    <string name="xray_group_name">%1$s (Xray)</string>
+    <string name="xray_group_suffix">\u0020(Xray)</string>
+    <string name="fallback_subscription_name">Abunəlik</string>
+    <string name="fallback_xray_name">Xray</string>
+    <string name="xray_remarks_with_tag">%1$s [%2$s]</string>
+    <string name="xray_remarks_with_index">%1$s [#%2$d]</string>
+    <string name="toast_select_group_first">Əvvəlcə abunəlik qrupu seçin</string>
+    <string name="toast_subscription_not_found">Seçilmiş abunəlik tapılmadı</string>
+    <string name="toast_select_source_subscription">Mənbə abunəliyi seçin, onun (Xray) qrupunu deyil</string>
+    <string name="toast_no_custom_profiles">Seçilmiş abunəlikdə xüsusi Xray JSON profilləri tapılmadı</string>
+    <string name="toast_no_profiles_converted_skipped">Profil çevrilmədi (%1$d buraxıldı)</string>
+    <string name="toast_no_convertible_outbounds">Çevrilə bilən Xray outbound-ları tapılmadı</string>
+    <string name="toast_conversion_failed">Çevirmə uğursuz oldu (%1$s)</string>
+    <string name="toast_converted_profiles">%1$d profil \"%2$s\" qrupuna çevrildi</string>
+    <string name="toast_converted_profiles_details">%1$d profil \"%2$s\" qrupuna çevrildi (%3$s)</string>
+    <string name="toast_skipped_count">%1$d buraxıldı</string>
+    <string name="toast_warning_count">%1$d xəbərdarlıq</string>
+    <string name="toast_v2rayng_not_ready">v2rayNG hələ hazır deyil</string>
+</resources>

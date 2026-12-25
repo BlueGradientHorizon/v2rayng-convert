@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="module_description">Converte perfis personalizados Xray JSON de assinaturas do v2rayNG em perfis normais.</string>
+    <string name="menu_convert_xray_profiles">Converter perfis Xray personalizados</string>
+    <string name="xray_group_name">%1$s (Xray)</string>
+    <string name="xray_group_suffix">\u0020(Xray)</string>
+    <string name="fallback_subscription_name">Assinatura</string>
+    <string name="fallback_xray_name">Xray</string>
+    <string name="xray_remarks_with_tag">%1$s [%2$s]</string>
+    <string name="xray_remarks_with_index">%1$s [#%2$d]</string>
+    <string name="toast_select_group_first">Selecione primeiro um grupo de assinatura</string>
+    <string name="toast_subscription_not_found">A assinatura selecionada não foi encontrada</string>
+    <string name="toast_select_source_subscription">Selecione a assinatura de origem, não o grupo (Xray) dela</string>
+    <string name="toast_no_custom_profiles">Nenhum perfil personalizado Xray JSON encontrado na assinatura selecionada</string>
+    <string name="toast_no_profiles_converted_skipped">Nenhum perfil convertido (%1$d ignorado(s))</string>
+    <string name="toast_no_convertible_outbounds">Nenhum outbound Xray conversível encontrado</string>
+    <string name="toast_conversion_failed">Falha na conversão (%1$s)</string>
+    <string name="toast_converted_profiles">%1$d perfil(is) convertido(s) para \"%2$s\"</string>
+    <string name="toast_converted_profiles_details">%1$d perfil(is) convertido(s) para \"%2$s\" (%3$s)</string>
+    <string name="toast_skipped_count">%1$d ignorado(s)</string>
+    <string name="toast_warning_count">%1$d aviso(s)</string>
+    <string name="toast_v2rayng_not_ready">O v2rayNG ainda não está pronto</string>
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="module_description">Преобразует пользовательские JSON-профили Xray из подписок v2rayNG в обычные профили.</string>
+    <string name="menu_convert_xray_profiles">Преобразовать профили Xray</string>
+    <string name="xray_group_name">%1$s (Xray)</string>
+    <string name="xray_group_suffix">\u0020(Xray)</string>
+    <string name="fallback_subscription_name">Подписка</string>
+    <string name="fallback_xray_name">Xray</string>
+    <string name="xray_remarks_with_tag">%1$s [%2$s]</string>
+    <string name="xray_remarks_with_index">%1$s [#%2$d]</string>
+    <string name="toast_select_group_first">Сначала выберите группу подписки</string>
+    <string name="toast_subscription_not_found">Выбранная подписка не найдена</string>
+    <string name="toast_select_source_subscription">Выберите исходную подписку, а не её группу (Xray)</string>
+    <string name="toast_no_custom_profiles">В выбранной подписке нет пользовательских JSON-профилей Xray</string>
+    <string name="toast_no_profiles_converted_skipped">Профили не преобразованы (пропущено: %1$d)</string>
+    <string name="toast_no_convertible_outbounds">Не найдено подходящих outbound Xray для преобразования</string>
+    <string name="toast_conversion_failed">Ошибка преобразования (%1$s)</string>
+    <string name="toast_converted_profiles">Преобразовано профилей: %1$d в группу \"%2$s\"</string>
+    <string name="toast_converted_profiles_details">Преобразовано профилей: %1$d в группу \"%2$s\" (%3$s)</string>
+    <string name="toast_skipped_count">пропущено: %1$d</string>
+    <string name="toast_warning_count">предупреждений: %1$d</string>
+    <string name="toast_v2rayng_not_ready">v2rayNG ещё не готов</string>
+</resources>

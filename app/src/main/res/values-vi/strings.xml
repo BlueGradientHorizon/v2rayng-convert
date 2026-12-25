@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="module_description">Chuyển đổi hồ sơ Xray JSON tùy chỉnh từ các gói đăng ký v2rayNG thành hồ sơ thông thường.</string>
+    <string name="menu_convert_xray_profiles">Chuyển đổi hồ sơ Xray tùy chỉnh</string>
+    <string name="xray_group_name">%1$s (Xray)</string>
+    <string name="xray_group_suffix">\u0020(Xray)</string>
+    <string name="fallback_subscription_name">Gói đăng ký</string>
+    <string name="fallback_xray_name">Xray</string>
+    <string name="xray_remarks_with_tag">%1$s [%2$s]</string>
+    <string name="xray_remarks_with_index">%1$s [#%2$d]</string>
+    <string name="toast_select_group_first">Hãy chọn nhóm gói đăng ký trước</string>
+    <string name="toast_subscription_not_found">Không tìm thấy gói đăng ký đã chọn</string>
+    <string name="toast_select_source_subscription">Hãy chọn gói đăng ký gốc, không phải nhóm (Xray) của nó</string>
+    <string name="toast_no_custom_profiles">Không tìm thấy hồ sơ Xray JSON tùy chỉnh nào trong gói đăng ký đã chọn</string>
+    <string name="toast_no_profiles_converted_skipped">Không có hồ sơ nào được chuyển đổi (đã bỏ qua %1$d)</string>
+    <string name="toast_no_convertible_outbounds">Không tìm thấy outbound Xray nào có thể chuyển đổi</string>
+    <string name="toast_conversion_failed">Chuyển đổi thất bại (%1$s)</string>
+    <string name="toast_converted_profiles">Đã chuyển đổi %1$d hồ sơ vào \"%2$s\"</string>
+    <string name="toast_converted_profiles_details">Đã chuyển đổi %1$d hồ sơ vào \"%2$s\" (%3$s)</string>
+    <string name="toast_skipped_count">đã bỏ qua %1$d</string>
+    <string name="toast_warning_count">%1$d cảnh báo</string>
+    <string name="toast_v2rayng_not_ready">v2rayNG chưa sẵn sàng</string>
+</resources>
