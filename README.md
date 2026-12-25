@@ -2,7 +2,7 @@
 
 An LSPosed (Xposed) module for [v2rayNG](https://github.com/2dust/v2rayNG) that converts custom Xray JSON profiles from a subscription into regular, typed v2rayNG profiles.
 
-The module works entirely through runtime hooks: it does not modify or repackage the v2rayNG APK.
+When used with LSPosed, the module works entirely through runtime hooks and does not modify or repackage the v2rayNG APK. For devices without root or LSPosed, GitHub Actions also builds NPatch-integrated patched v2rayNG APKs with this module embedded.
 
 ## Why
 
@@ -72,7 +72,21 @@ Both the standard nested Xray outbound layout (`vnext`, `servers`, `users`, `pee
    - `com.v2ray.ang.fdroid` for the F-Droid build
 5. Force-stop and reopen v2rayNG.
 
-The module intentionally has no activities or launcher icon. It is managed through LSPosed.
+The module intentionally has no activities or launcher icon. When installed as a module, it is managed through LSPosed.
+
+### No root / LSPosed (NPatch integrated APK)
+
+If root or LSPosed is not available, download a patched APK produced by the GitHub Actions workflow:
+
+1. Open the latest successful **Build** workflow run and download one of the patched APK artifacts:
+   - `v2rayNG_2.4.9_arm64-v8a-npatch.apk`
+   - `v2rayNG_2.4.9_universal-npatch.apk`
+2. Before uninstalling the existing v2rayNG (required if it was signed with a different key), back up your profiles using the corresponding functions in v2rayNG's **Backup & Restore** section, then restore them in the patched APK after installation.
+3. Install and open the patched APK. The module is already embedded, so neither LSPosed nor NPatch Manager is required.
+
+The workflow downloads the official non-F-Droid `arm64-v8a` and `universal` v2rayNG APKs for the configured `V2RAYNG_TAG` from the `2dust/v2rayNG` releases and embeds this module with NPatch integrated mode (`--embed`). The v2rayNG version used for patching is set by `V2RAYNG_TAG` in `.github/workflows/build.yml`.
+
+NPatch integrated builds require Android 9 or newer and a supported ABI (`arm64-v8a` or `x86_64`). Hot reload is an LSPosed-only feature and is not available in integrated APKs; module or v2rayNG updates require a newly patched APK.
 
 ## Usage
 
@@ -90,7 +104,7 @@ Run the action again after a subscription update to refresh the generated group.
 - Outbounds with multiple servers, multiple users or multiple WireGuard peers are skipped because a regular v2rayNG profile can represent only one endpoint/user/peer.
 - Some fields that cannot be represented in a regular profile (for example custom WebSocket headers or custom TLS certificates) are omitted; the conversion reports warnings/skipped counts in a toast.
 - The module is tied to v2rayNG 2.4.9 class and Compose UI hook points. A future v2rayNG update may require corresponding module updates.
-- This project is not affiliated with the v2rayNG, Xray-core or LSPosed projects.
+- This project is not affiliated with the v2rayNG, Xray-core, LSPosed or NPatch projects.
 
 ## Building
 
