@@ -41,8 +41,8 @@ jobs:
       - name: Upload APK
         uses: actions/upload-artifact@v7
         with:
+          name: v2rayNG-convert
           path: app/build/outputs/apk/debug/v2rayNG-convert.apk
-          archive: false
           if-no-files-found: error
 
   npatch:
@@ -52,7 +52,7 @@ jobs:
       - name: Download module APK
         uses: actions/download-artifact@v7
         with:
-          name: v2rayNG-convert.apk
+          name: v2rayNG-convert
           path: module
 
       - name: Set up Java
@@ -90,13 +90,13 @@ jobs:
       - name: Upload patched arm64 APK
         uses: actions/upload-artifact@v7
         with:
+          name: v2rayNG-${{ env.V2RAYNG_TAG }}-arm64-v8a-npatch
           path: out/v2rayNG_${{ env.V2RAYNG_TAG }}_arm64-v8a-npatch.apk
-          archive: false
           if-no-files-found: error
 
       - name: Upload patched universal APK
         uses: actions/upload-artifact@v7
         with:
+          name: v2rayNG-${{ env.V2RAYNG_TAG }}-universal-npatch
           path: out/v2rayNG_${{ env.V2RAYNG_TAG }}_universal-npatch.apk
-          archive: false
           if-no-files-found: error
